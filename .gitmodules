@@ -1,0 +1,36 @@
+[submodule "BSc. Informatics and Software Science/Graduation Project/car-market-price-prediction"]
+	path = BSc. Informatics and Software Science/Graduation Project/car-market-price-prediction
+	url = https://github.com/AlexDim1/car-market-price-prediction.git
+[submodule "BSc. Informatics and Software Science/Semester 2/Object-Oriented Programming/2D Shape Editor"]
+	path = BSc. Informatics and Software Science/Semester 2/Object-Oriented Programming/2D Shape Editor
+	url = https://github.com/AlexDim1/2D-Shape-Editor.git
+[submodule "BSc. Informatics and Software Science/Semester 3/Java Programming/daskalobg"]
+	path = BSc. Informatics and Software Science/Semester 3/Java Programming/daskalobg
+	url = https://github.com/bloommyy/daskalobg.git
+[submodule "BSc. Informatics and Software Science/Semester 3/Synthesis and Analysis of Algorithms/BubbleSort Visualiser"]
+	path = BSc. Informatics and Software Science/Semester 3/Synthesis and Analysis of Algorithms/BubbleSort Visualiser
+	url = https://github.com/AlexDim1/BubbleSort-Visualiser.git
+[submodule "BSc. Informatics and Software Science/Semester 4/Internet Technologies/Bookstore"]
+	path = BSc. Informatics and Software Science/Semester 4/Internet Technologies/Bookstore
+	url = https://github.com/AlexDim1/Bookstore.git
+[submodule "BSc. Informatics and Software Science/Semester 5/Cryptography/Encryption-by-Poem"]
+	path = BSc. Informatics and Software Science/Semester 5/Cryptography/Encryption-by-Poem
+	url = https://github.com/AlexDim1/Encryption-by-Poem.git
+[submodule "BSc. Informatics and Software Science/Semester 5/Cryptography/TST-Cipher"]
+	path = BSc. Informatics and Software Science/Semester 5/Cryptography/TST-Cipher
+	url = https://github.com/AlexDim1/TST-Cipher.git
+[submodule "BSc. Informatics and Software Science/Semester 5/Software Technologies/findwork"]
+	path = BSc. Informatics and Software Science/Semester 5/Software Technologies/findwork
+	url = https://github.com/AlexDim1/findwork.git
+[submodule "BSc. Informatics and Software Science/Semester 6/Parallel Programming/concurrent-votes-counter"]
+	path = BSc. Informatics and Software Science/Semester 6/Parallel Programming/concurrent-votes-counter
+	url = https://github.com/AlexDim1/concurrent-votes-counter.git
+[submodule "BSc. Informatics and Software Science/Semester 7/AI/ai-snake-game"]
+	path = BSc. Informatics and Software Science/Semester 7/AI/ai-snake-game
+	url = https://github.com/bloommyy/ai-snake-game.git
+[submodule "BSc. Informatics and Software Science/Semester 8/3D Technologies and Virtual Reality/MebelAR"]
+	path = BSc. Informatics and Software Science/Semester 8/3D Technologies and Virtual Reality/MebelAR
+	url = https://github.com/AlexDim1/MebelAR.git
+[submodule "MSc. Informatics and Software Science/Semester 2/Software Systems for Business Management/Adoptly"]
+	path = MSc. Informatics and Software Science/Semester 2/Software Systems for Business Management/Adoptly
+	url = https://github.com/AdoptlyBG/Adoptly.git
